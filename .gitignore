@@ -1,0 +1,6 @@
+/vendor/
+/.idea/
+/.env
+/storage/logs/
+/storage/reports/*
+!/storage/reports/.gitkeep
